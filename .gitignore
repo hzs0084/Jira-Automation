@@ -1,0 +1,13 @@
+# .gitignore
+# Ignore the .env file which contains sensitive information
+.env  
+
+# Ignore Python bytecode files
+__pycache__/
+*.pyc
+# Ignore virtual environment directories
+.wsl-venv/
+venv/
+env/
+.vscode/
+
