@@ -7,4 +7,5 @@ Making a script to improve my access-audit comparison
 ### Friday Jun 5th 2026
 
 - As of now I can connect to the server and then retrieve the boards. 
+- testing changes
 
